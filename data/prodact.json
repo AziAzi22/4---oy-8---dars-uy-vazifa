@@ -1,0 +1,20 @@
+[
+    {
+        "id": "cc0bb2f3-270e-4a36-8af3-2a0553ee8bb4",
+        "name": "Milk",
+        "price": 15000,
+        "shelf_life": "1 hafta"
+    },
+    {
+        "id": "7f361963-8bc4-483d-913c-90ec5e0a9c50",
+        "name": "apple",
+        "price": 40000,
+        "shelf_life": "10 days"
+    },
+    {
+        "id": "1d0ad248-e341-4506-9c62-95ebc489086f",
+        "name": "fish",
+        "price": 80000,
+        "shelf_life": "2 month"
+    }
+]
