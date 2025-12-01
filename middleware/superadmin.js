@@ -39,4 +39,4 @@ const superAdmin = (req, res, next) => {
   }
 };
 
-module.exports = superAdmin
+module.exports = superAdmin;

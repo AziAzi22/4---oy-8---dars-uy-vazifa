@@ -51,11 +51,11 @@ const getOneProdact = async (req, res) => {
     const { id } = req.params;
     const foundedProdact = data.find((el) => el.id === id);
     if (!foundedProdact) {
-      return res.status().json({
+      return res.status(404).json({
         message: "prodact not found 🤷‍♂️",
       });
     }
-    res.status(200).json(foundedData);
+    res.status(200).json(foundedProdact);
   } catch (error) {
     res.status(500).json({
       message: error.message,
@@ -74,7 +74,7 @@ const updateProdact = (req, res) => {
     const foundedProdact = prodact.find((item) => item.id === id);
 
     if (!foundedProdact) {
-      return res.status().json({
+      return res.status(404).json({
         message: "prodact not found 🤷‍♂️",
       });
     }
